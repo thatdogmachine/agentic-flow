@@ -120,7 +120,7 @@
     "axios": "^1.12.2",
     "claude-flow": "^2.0.0",
     "dotenv": "^16.4.5",
-    "express": "^5.1.0",
+    "express": "^5.2.1",
     "fastmcp": "^3.19.0",
     "http-proxy-middleware": "^3.0.5",
     "tiktoken": "^1.0.22",
